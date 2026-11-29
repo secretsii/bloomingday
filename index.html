@@ -1432,7 +1432,7 @@
                 type: "music_player",
                 artwork: "images/scratch22.jpeg",
                 songTitle: "Love Song",
-                artist: " ౿ㅤ ♡",
+                artist: "˖ ౿ㅤ ❤︎ .",
                 songs: [
                     { title: "Style", artist: "Taylor Swift", duration: "3:45", url: "https://open.spotify.com/track/6cx5CvFhqN19efStehJqoW?si=gFdSdcqRQiKETF3RR1ExUg", cover: "images/music1.jpg" },
                     { title: "Every Summertime", artist: "NIKI", duration: "2:59", url: "https://open.spotify.com/track/2eAvDnpXP5W0cVtiI0PUxV?si=b6sGcEhcRwWer3ddr7WPvg", cover: "images/music2.jpg" },
@@ -1725,7 +1725,7 @@
             artworkDiv.innerHTML = `<img src="${data.songs[0].cover}" id="albumArtwork"><div class="player-artwork-overlay"><h4>${data.songTitle}</h4><p>${data.artist}</p></div>`;
             wrapper.appendChild(artworkDiv);
             const playlistDiv = document.createElement('div'); playlistDiv.className = 'playlist-section';
-            playlistDiv.innerHTML = `<div class="playlist-header"><span>୭ ˚. ᵎᵎ</span><span>${data.songs.length} song</span></div><div class="playlist-songs" id="playlistSongs"></div>`;
+            playlistDiv.innerHTML = `<div class="playlist-header"><span>❀  ꒱  ˖ׄ  ♪</span><span>${data.songs.length} song</span></div><div class="playlist-songs" id="playlistSongs"></div>`;
             wrapper.appendChild(playlistDiv);
             const songsContainer = playlistDiv.querySelector('#playlistSongs');
             function updateActiveSongInList() { songsContainer.querySelectorAll('.playlist-song-item').forEach((item, idx) => idx === currentSongIndex ? item.classList.add('active') : item.classList.remove('active')); }
